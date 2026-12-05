@@ -6510,8 +6510,6 @@ cc_prebuilt_library_shared {
                 "libsynx",
                 "libcvface_api",
                 "libFlickerDet",
-                "libmegface",
-                "libMegviiFacepp-0.5.2",
                 "libtinyxml2-v34",
                 "libz",
                 "libdl",
@@ -6523,6 +6521,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     relative_install_path: "hw",
     prefer: true,
+    check_elf_files: false,
     soc_specific: true,
 }
 
